@@ -1,6 +1,3 @@
-# RedHat-RHCSA-EX200
-Hands-on preparation for the Red Hat Certified System Administrator EX200 certification.
-
 # RHCSA EX200 — Preparation
 
 A hands-on learning journey towards the **Red Hat Certified System Administrator (RHCSA EX200)** certification.
